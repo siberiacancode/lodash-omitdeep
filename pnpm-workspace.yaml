@@ -2,10 +2,10 @@ allowBuilds:
   esbuild: true
   lefthook: true
 minimumReleaseAgeExclude:
-  - "@siberiacancode/lefthook"
-  - "@siberiacancode/vitest"
-  - "@siberiacancode/oxfmt"
-  - "@siberiacancode/eslint"
+  - '@siberiacancode/lefthook'
+  - '@siberiacancode/vitest'
+  - '@siberiacancode/oxfmt'
+  - '@siberiacancode/eslint'
 publicHoistPattern:
   - eslint
   - oxfmt
