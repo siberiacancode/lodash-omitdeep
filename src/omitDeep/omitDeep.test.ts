@@ -1,7 +1,9 @@
-import { omitDeep } from '../omitDeep/omitDeep';
+import { expect, it } from "vitest";
 
-it('omitDeep', () => {
-  const object = { a: 'a', b: 'b' };
-  const result = { b: 'b' };
-  expect(omitDeep(object, 'a')).toEqual(result);
+import { omitDeep } from "../omitDeep/omitDeep";
+
+it("omitDeep", () => {
+  const object = { a: "a", b: "b" };
+  const result = { b: "b" };
+  expect(omitDeep(object, "a")).toEqual(result);
 });

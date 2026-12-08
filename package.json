@@ -1,35 +1,41 @@
 {
   "name": "lodash-omitdeep",
-  "type": "module",
-  "version": "1.11.0",
+  "version": "1.12.0",
   "description": "lodash omitDeep/omitByDeep object key/value recursively",
+  "keywords": [
+    "deep",
+    "delete",
+    "key",
+    "keys",
+    "lodash",
+    "object",
+    "omit",
+    "omitBy",
+    "omitByDeep",
+    "omitDeep",
+    "remove"
+  ],
+  "homepage": "https://github.com/siberiacancode/lodash-omitdeep",
+  "bugs": {
+    "url": "https://github.com/siberiacancode/lodash-omitdeep/issues"
+  },
+  "license": "MIT",
   "author": {
     "name": "SIBERIA CAN CODE 🧊",
     "url": "https://github.com/siberiacancode"
   },
-  "license": "MIT",
-  "homepage": "https://github.com/siberiacancode/lodash-omitdeep",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/siberiacancode/lodash-omitdeep.git"
   },
-  "bugs": {
-    "url": "https://github.com/siberiacancode/lodash-omitdeep/issues"
-  },
-  "keywords": [
-    "lodash",
-    "omit",
-    "omitDeep",
-    "omitBy",
-    "omitByDeep",
-    "key",
-    "keys",
-    "delete",
-    "remove",
-    "object",
-    "deep"
+  "files": [
+    "dist"
   ],
+  "type": "module",
   "sideEffects": false,
+  "main": "dist/cjs/index.cjs",
+  "module": "dist/esm/index.mjs",
+  "types": "dist/esm/index.d.mts",
   "exports": {
     ".": {
       "import": {
@@ -42,36 +48,30 @@
       }
     }
   },
-  "main": "dist/cjs/index.cjs",
-  "module": "dist/esm/index.mjs",
-  "types": "dist/esm/index.d.mts",
-  "files": [
-    "dist"
-  ],
   "scripts": {
-    "prepublishOnly": "yarn unit-test run && yarn build",
-    "build": "tsdown",
+    "prepublishOnly": "pnpm unit-test --run && pnpm build",
+    "build": "vp pack",
     "lint": "eslint . --fix",
-    "type": "tsc --noEmit",
-    "format": "oxfmt",
-    "pretty": "yarn type && yarn lint && yarn format",
+    "type": "vp check",
+    "format": "vp fmt .",
+    "pretty": "pnpm type && pnpm lint && pnpm format",
     "prepare": "lefthook install",
-    "unit-test": "vitest"
-  },
-  "peerDependencies": {
-    "lodash": "^4"
+    "unit-test": "vp test --typecheck"
   },
   "dependencies": {
     "lodash": "^4"
   },
   "devDependencies": {
-    "@siberiacancode/eslint": "^2.19.1",
-    "@siberiacancode/lefthook": "^1.0.2",
-    "@siberiacancode/oxfmt": "^1.0.0",
-    "@siberiacancode/vitest": "^2.6.0",
-    "@types/lodash": "^4.17.27",
-    "@types/node": "^26.6.6",
-    "tsdown": "^0.23.7",
-    "typescript": "^6.0.3"
+    "@siberiacancode/eslint": "^2.20.0",
+    "@siberiacancode/lefthook": "^1.2.0",
+    "@siberiacancode/oxfmt": "^1.1.0",
+    "@siberiacancode/vitest": "^2.7.0",
+    "@types/lodash": "^4.17.28",
+    "@types/node": "^26.6.11",
+    "typescript": "^6.0.3",
+    "vite-plus": "^1.9.0"
+  },
+  "peerDependencies": {
+    "lodash": "^4"
   }
 }

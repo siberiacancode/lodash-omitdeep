@@ -2,10 +2,10 @@
   "compilerOptions": {
     "target": "esnext",
     "lib": ["dom", "es2021"],
+    "rootDir": "src",
     "module": "esnext",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "resolveJsonModule": true,
-    "types": ["vitest/globals"],
     "strict": true,
     "noFallthroughCasesInSwitch": true,
     "noUnusedLocals": true,
